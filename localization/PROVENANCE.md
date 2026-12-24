@@ -30,4 +30,4 @@
 
 ## 许可状态
 
-本项目原创安装脚本与翻译词库从 `v0.4.0` 起按 PolyForm Strict License 1.0.0 提供；此前至 `v0.3.3` 的发布版本仍适用其发布时的 MIT License。仓库保留 `LICENSE`、`LICENSING.md` 与 `NOTICE`。n8n 本体不包含在本项目中，仍遵循 [n8n LICENSE.md](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)。
+本项目所有版本中有权授权的原创安装脚本、译文和文档均可按 [MIT 许可](../LICENSE)使用。旧版本的授权范围详见 [LICENSING.md](../LICENSING.md)。上游英文键、原始文案、代码和商标等第三方材料的权利仍归各自权利人所有，详见 [NOTICE](../NOTICE)。本项目不包含 n8n 本体，n8n 继续适用[其官方许可](https://github.com/n8n-io/n8n/blob/master/LICENSE.md)。

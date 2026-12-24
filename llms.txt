@@ -3,7 +3,7 @@
 > Multilingual interface localization installer for self-hosted n8n, including Simplified Chinese, Traditional Chinese, and Spanish. It does not contain or install n8n itself.
 
 Repository: https://github.com/Melaszzzz/n8n-localization
-License: PolyForm Strict 1.0.0 from v0.4.0; unmodified noncommercial use only unless separately authorized
+License: MIT for original project materials in all versions. See LICENSE, LICENSING.md and NOTICE for scope and third-party rights.
 Platforms: macOS, Windows, Linux
 Deployment: self-hosted n8n only; n8n Cloud is not supported
 Locales:

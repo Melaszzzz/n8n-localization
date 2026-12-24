@@ -30,7 +30,7 @@
   "bugs": {
     "url": "https://github.com/Melaszzzz/n8n-localization/issues"
   },
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "type": "module",
   "bin": {
     "n8n-localize": "scripts/install-existing-n8n.mjs",

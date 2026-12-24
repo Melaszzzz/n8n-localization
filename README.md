@@ -96,6 +96,6 @@ GitHub Actions validate dictionaries, installers, and package contents on macOS,
 
 ## License
 
-Releases from `v0.4.0` onward are source-available under the [PolyForm Strict License 1.0.0](LICENSE). Unmodified noncommercial use is permitted; commercial use, modification, derivative works, and redistribution require separate written authorization. See [LICENSING.md](LICENSING.md).
+The [MIT License](LICENSE) covers the project's original work across all versions. It permits commercial use, modification, and redistribution. Include the copyright and permission notices in all copies or substantial portions. See [LICENSING.md](LICENSING.md) for earlier releases.
 
 n8n is not included and remains subject to the [n8n license](https://github.com/n8n-io/n8n/blob/master/LICENSE.md). See [NOTICE](NOTICE) for details.

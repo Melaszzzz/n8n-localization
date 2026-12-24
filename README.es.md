@@ -96,6 +96,6 @@ GitHub Actions valida los diccionarios, los instaladores y el contenido del paqu
 
 ## Licencia
 
-Las versiones publicadas desde `v0.4.0` tienen el código fuente disponible bajo la [licencia PolyForm Strict 1.0.0](LICENSE). Se permite el uso no comercial sin modificaciones; el uso comercial, la modificación, las obras derivadas y la redistribución requieren autorización previa por escrito. Consulte [LICENSING.md](LICENSING.md).
+La [licencia MIT](LICENSE) cubre el contenido original del proyecto en todas las versiones. Permite el uso comercial, la modificación y la redistribución. Incluya los avisos de derechos de autor y de permiso en todas las copias o partes sustanciales. Para las versiones anteriores, consulte [LICENSING.md](LICENSING.md).
 
 n8n no está incluido y sigue sujeto a la [licencia oficial de n8n](https://github.com/n8n-io/n8n/blob/master/LICENSE.md). Consulte [NOTICE](NOTICE) para obtener más información.
