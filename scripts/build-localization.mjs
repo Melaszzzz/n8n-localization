@@ -115,7 +115,8 @@ const runtime = String.raw`(() => {
       if (!templateToken.test(source)) return false;
       templateToken.lastIndex = 0;
       const fixedLetters = source.replace(templateToken, '').replace(/[^A-Za-z]/g, '');
-      return fixedLetters.length >= 4;
+      // Only allow short labels with a known format and validated numeric count.
+      return fixedLetters.length >= 4 || source === 'All ({count})' || source === '{count} new';
     })
     .map(([source, target]) => {
       templateToken.lastIndex = 0;
@@ -128,7 +129,8 @@ const runtime = String.raw`(() => {
         cursor = match.index + match[0].length;
       }
       pattern += escapeRegExp(source.slice(cursor)) + '$';
-      return { regex: new RegExp(pattern), target, tokens };
+      const phoneNumber = source.startsWith('Your number {number} ');
+      return { regex: new RegExp(pattern), target, tokens, phoneNumber };
     });
   const translatedAttributes = ['aria-label', 'placeholder', 'title'];
   const skippedTags = new Set(['CODE', 'PRE', 'SCRIPT', 'STYLE', 'NOSCRIPT', 'TEXTAREA']);
@@ -284,7 +286,10 @@ const runtime = String.raw`(() => {
         const captured = match[index + 1];
         // Pluralization templates such as "{count} Tool" must never treat the
         // beginning of a real node name ("Call n8n Workflow Tool") as a count.
-        if (/^\{(?:count|index|total|completed|current|limit|size|number)\}$/i.test(token) &&
+        if (token === '{number}' && template.phoneNumber) {
+          // WhatsApp displays formatted numbers, not a plain numeric counter.
+          if (!/^\+?\d[\d ()-]{2,28}\d$/.test(captured)) capturesAreValid = false;
+        } else if (/^\{(?:count|index|total|completed|current|limit|size|number)\}$/i.test(token) &&
             !/^[-+]?\d[\d,.]*(?:\s*[A-Za-z%]+)?$/.test(captured.trim())) {
           capturesAreValid = false;
         }
